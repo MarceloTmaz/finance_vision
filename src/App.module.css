@@ -1,0 +1,144 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mainContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #2d3436;
+  background-color: #ffffff;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #2c3e50;
+  font-weight: 800;
+}
+
+.summaryContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.summaryCard {
+  padding: 20px;
+  border-radius: 12px;
+  background: #f1f2f6;
+  text-align: center;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05);
+}
+
+.summaryCard h2, .summaryCard p {
+  margin: 0;
+}
+
+.saldoPositivo { color: #2ecc71; }
+.saldoNegativo { color: #e74c3c; }
+
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.form input, .form select {
+  padding: 12px;
+  border: 1px solid #dfe6e9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form input:focus {
+  border-color: #3498db;
+}
+
+.btnPrimary {
+  padding: 12px 25px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btnPrimary:hover {
+  background-color: #2980b9;
+}
+
+/* Filtros e Lista */
+.historySection {
+  margin-top: 40px;
+}
+
+.filterGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filterBtn {
+  padding: 8px 16px;
+  border: 1px solid #3498db;
+  background: transparent;
+  color: #3498db;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filterBtnActive {
+  background: #3498db;
+  color: white;
+}
